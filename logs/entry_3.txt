@@ -6,3 +6,4 @@
 [2020-04-08 00:00:00] Entry token: delta-7759
 [2020-04-17 00:00:00] Entry token: vector-8454
 [2020-04-22 00:00:00] Entry token: gamma-9483
+[2020-05-03 00:00:00] Entry token: flow-3931
