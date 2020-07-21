@@ -16,3 +16,4 @@
 [2020-06-28 00:00:00] Entry token: vector-3390
 [2020-07-01 00:00:00] Entry token: alpha-9139
 [2020-07-07 00:00:00] Entry token: flow-1137
+[2020-07-21 00:00:00] Entry token: matrix-5300
