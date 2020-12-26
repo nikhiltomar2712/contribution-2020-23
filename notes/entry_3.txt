@@ -27,3 +27,4 @@
 [2020-10-27 00:00:00] Entry token: core-5662
 [2020-11-08 00:00:00] Entry token: signal-1083
 [2020-11-24 00:00:00] Entry token: alpha-1437
+[2020-12-26 00:00:00] Entry token: vector-2505
