@@ -33,3 +33,4 @@
 [2020-11-30 00:00:00] Entry token: matrix-6499
 [2020-12-18 00:00:00] Entry token: matrix-9451
 [2021-01-01 00:00:00] Entry token: gamma-3732
+[2021-01-16 00:00:00] Entry token: core-7990
