@@ -37,3 +37,4 @@
 [2021-02-15 00:00:00] Entry token: omega-3152
 [2021-02-21 00:00:00] Entry token: core-6803
 [2021-03-25 00:00:00] Entry token: beta-8636
+[2021-05-19 00:00:00] Entry token: delta-2944
