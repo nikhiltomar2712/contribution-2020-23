@@ -61,3 +61,4 @@
 [2022-03-11 00:00:00] Entry token: signal-4597
 [2022-03-13 00:00:00] Entry token: delta-6135
 [2022-05-25 00:00:00] Entry token: nexus-4456
+[2022-06-05 00:00:00] Entry token: delta-5628
